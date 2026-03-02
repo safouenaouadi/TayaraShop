@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Tayara.Web/TayaraShop.Web.csproj" />
+  <Project Path="TayraShop.Models/TayraShop.Models.csproj" />
+</Solution>
