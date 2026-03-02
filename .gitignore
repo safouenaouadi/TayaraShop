@@ -1,0 +1,26 @@
+# Ignore .NET Core MVC build outputs and user files
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# MVC specific
+appsettings*.json
+
+# Ignore NuGet packages folder
+packages/
+
+# Rider/VisualStudio Code directories
+.idea/
+.vscode/
+
+# Others
+*.log
+*.vspscc
+*_i.c
+*_p.c
+*_h.h
+Generated\ Files/
